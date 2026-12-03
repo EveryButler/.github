@@ -1,6 +1,6 @@
 <h1 align="center">EveryButler</h1>
 
-<p align="center"><b>Once only a lord had a butler. Today everybody has one.</b></p>
+<p align="center"><b>Once only a lord had a butler. Today everyone has one.</b></p>
 
 <p align="center">
   <a href="https://everybutler.com">everybutler.com</a> ·
